@@ -1,0 +1,12 @@
+.doc p{font-size:1.1rem;line-height:1.75;margin:1.1em 0}
+.story{display:grid;grid-template-columns:30% 1fr;align-items:center;gap:24px;padding:26px 0;border-top:1px solid var(--line);text-decoration:none}
+.story strong{font-size:1.35rem;line-height:1.2}
+.story p{margin:8px 0 0;font-size:1rem}
+.story img,.example{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:12px;border-bottom:1px solid var(--line)}
+th{background:var(--surface)}
+@media(prefers-reduced-motion:no-preference){.story img{transition:transform .2s}.story:hover img{transform:translateY(-4px)}}
+.story:hover strong,.story:focus-visible strong{text-decoration:underline}
+@media(max-width:580px){.story{grid-template-columns:1fr;gap:14px}td,th{padding:7px;font-size:.87rem}}
